@@ -43,7 +43,16 @@ The Linux version is new and hasn't been tried on many computers yet. If somethi
 
 ## 🆕 What's new
 
-### 🎤 0.9.16
+### 🎙️ 0.9.17
+🎙️ **Recording starts where you put the white line.**
+
+- 🎙️ Put the white line anywhere and press Record: it records from there. Before, with Loop turned on, it jumped back to the start of the loop
+- 🔁 With Loop on, it records from the white line to the end of the loop, then keeps going round the loop so you can do more takes
+
+<details>
+<summary><b>🕰️ Older updates</b></summary>
+
+### 0.9.16
 🎤 **Vocal Tune is easy to find now, FL Studio presets can come in together, and Wavebooth works on Linux.**
 
 - 🎤 Tuning your voice has its own button at the bottom now: **Vocal Tune**, with one big slider. Left is your own voice, right is fully tuned. It was called Pitch Tune before
@@ -54,9 +63,6 @@ The Linux version is new and hasn't been tried on many computers yet. If somethi
 - 🐧 Wavebooth works on Linux now
 - 🔌 Your own plugins and M4A export are only in the Windows version for now
 - 📄 The terms now say Windows and Linux
-
-<details>
-<summary><b>🕰️ Older updates</b></summary>
 
 ### 0.9.15
 🎛️ **FL Studio presets and projects come in much closer to FL now, and the whole app was checked for bugs again.**

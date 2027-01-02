@@ -1,9 +1,9 @@
 {
- "version": "0.9.16",
- "file": "Wavebooth-Update-0.9.16.exe",
- "sha256": "c2647e26f18e491ed161658ca7d4839dacbd183162fc146a6c683dd4e58328fe",
- "notes": "\ud83c\udfa4 Vocal Tune is easy to find now, FL Studio presets can come in together, and Wavebooth works on Linux.\n\ud83c\udfa4 Tuning your voice has its own button at the bottom now: Vocal Tune, with one big slider. Left is your own voice, right is fully tuned. It was called Pitch Tune before\n\ud83c\udfad Voice Changer has its own button too\n\ud83d\udfe2 A green dot shows which of the two is on\n\ud83c\udf9b\ufe0f Add several FL Studio presets at once: pick all the presets of one song together, say what each one is for, and Wavebooth sets up the tracks, groups and reverb for you\n\ud83c\udf9a\ufe0f One-Knob Enhancer on mode D sounds closer to FL Studio. Songs that use mode D will sound a little different, mostly softer\n\ud83d\udc27 Wavebooth works on Linux now\n\ud83d\udd0c Your own plugins and M4A export are only in the Windows version for now\n\ud83d\udcc4 The terms now say Windows and Linux",
+ "version": "0.9.17",
+ "file": "Wavebooth-Update-0.9.17.exe",
+ "sha256": "c2c42369d0f32a5fae95721d79ea65b8c19772353446ef85a74a6fd63f95ec0f",
+ "notes": "\ud83c\udf99\ufe0f Recording starts where you put the white line.\n\ud83c\udf99\ufe0f Put the white line anywhere and press Record: it records from there. Before, with Loop turned on, it jumped back to the start of the loop\n\ud83d\udd01 With Loop on, it records from the white line to the end of the loop, then keeps going round the loop so you can do more takes",
  "others": {
-  "linux": "0.9.16"
+  "linux": "0.9.17"
  }
 }
